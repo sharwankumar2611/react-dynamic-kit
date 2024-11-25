@@ -1,0 +1,66 @@
+{
+  "name": "react-dynamic-kit",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "rollup": "rollup -c --bundleConfigAsCjs"
+  },
+  "author": "@sk",
+  "license": "MIT",
+  "type": "module",
+"keywords": [
+  "react",
+  "react-component",
+  "mui",
+  "form",
+  "dynamic-form",
+  "form-builder",
+  "react-hook-form",
+  "validation",
+  "auto-complete",
+  "form-validation",
+  "select-field",
+  "multi-select",
+  "form-schema",
+  "nested-form",
+  "material-ui",
+  "dynamic-ui",
+  "react-forms",
+  "form-handling"
+],
+  "devDependencies": {
+    "@babel/preset-env": "^7.22.5",
+    "@babel/preset-react": "^7.22.5",
+    "@babel/preset-typescript": "^7.22.5",
+    "@rollup/plugin-commonjs": "^25.0.1",
+    "@rollup/plugin-node-resolve": "^15.1.0",
+    "@rollup/plugin-terser": "^0.4.3",
+    "@rollup/plugin-typescript": "^11.1.1",
+    "prop-types": "^15.8.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "rollup": "^3.25.1",
+    "rollup-plugin-dts": "^5.3.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "tslib": "^2.5.3",
+    "typescript": "^5"
+  },
+  "peerDependencies": {
+    "@types/react": "^18.0.0",
+    "moment": "^2.29.4",
+    "@emotion/react": "^11.13.3",
+    "@emotion/styled": "^11.13.0",
+    "@mui/icons-material": "^6.1.7",
+    "@mui/material": "^6.1.7",
+    "@mui/x-date-pickers": "^7.22.3",
+    "react-hook-form": "^7.53.1",
+    "dayjs": "^1.11.13",
+    "react": "^18.0.0"
+  },
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js" ,
+  "files": [
+    "dist"
+  ],
+  "types": "dist/react-dynamic-kit.d.ts"
+}
