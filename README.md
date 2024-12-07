@@ -1,19 +1,19 @@
-# `React-react-dynamic-kit`
+# `react-dynamic-kit`
 
-React-react-dynamic-kit is a lightweight and flexible library for creating dynamic, reusable, and highly customizable React components.
+react-dynamic-kit is a lightweight and flexible library for creating dynamic, reusable, and highly customizable React components.
 
 # Installation
 
-To install React-react-dynamic-kit, use npm 
+To install react-dynamic-kit, use npm 
 [Repository](https://github.com)
 
 ````nodejs
-  npm install react-react-dynamic-kit
+  npm install react-dynamic-kit
 ````
 
 # Usage
 
-**React-react-dynamic-kit**  is a lightweight and flexible library for building dynamic and reusable components in React. It simplifies the creation of complex forms, interactive UI elements, and customizable components, making it ideal for rapidly developing scalable applications.
+**react-dynamic-kit**  is a lightweight and flexible library for building dynamic and reusable components in React. It simplifies the creation of complex forms, interactive UI elements, and customizable components, making it ideal for rapidly developing scalable applications.
 
 
 # 1. Dynamic Form
@@ -68,7 +68,22 @@ To install React-react-dynamic-kit, use npm
 | `nestedFields`        | `FieldSchema[]`               | `false`  | Array of nested field schemas (applicable for complex forms with nested structures)                                                                  |
 
 
-#### 3. Field Validation Rules
+#### 1. Field Types
+   * The ComponentType defines the types of input components available for use in the DynamicForm. Each type corresponds to a specific input behavior.
+
+|fieldType	|Description|
+|-----------|-----------|
+|`textField`	|A standard text input field |
+|`selectField`|A dropdown menu for single selection|
+|`multiSelectField`	|A dropdown menu for multiple selections|
+|`radioField`	|Radio buttons for exclusive selection|
+|`dateField`	|A date picker input|
+|`autoCompleteField`	|An autocomplete input field|
+
+
+
+
+### 3. Field Validation Rules
   *  Validation rules for fields
 
 | Name                  | Type                        | Required | Details                                                                                                                                              |
@@ -108,7 +123,7 @@ To install React-react-dynamic-kit, use npm
 
 ```typescript
 import React from 'react';
-import {DynamicForm} from "react-react-dynamic-kit" 
+import {DynamicForm} from "react-dynamic-kit" 
 
 export interface userFromSchema {
   firstName: string;
